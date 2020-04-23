@@ -62,7 +62,7 @@ Before a pull request can make it into chunkie, it needs to be up to standards. 
 - New / changed code must be tested. There should be new tests.
 - All existing tests must pass: ADD TESTING AUTOMATION
 - All new / changed code must be documented.
-- Code should adore to the requirements listed in Code quality
+- Code should adore to the requirements listed in [Coding style](https://github.com/fastalgorithms/chunkie/wiki/Coding-style)
 
 Once all of these are taken care of, create a Github pull request using the Github web interface. You will have to push your branch to origin (Github fork) first in order for the web interface to know about your branch. Fill out the Pull Request Template. Then hit submit.
 

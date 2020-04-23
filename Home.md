@@ -2,3 +2,5 @@ This wiki contains developer information for the chunkie package. It is modeled 
 
 # Developer process
 
+* [Overview](https://github.com/fastalgorithms/chunkie/wiki/Overview)
+* [Coding style](https://github.com/fastalgorithms/chunkie/wiki/Coding-style)

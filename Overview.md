@@ -2,7 +2,7 @@ We don't like process, but it's necessary for coordinating a development team. W
 
 - Ensure the proposed changes are maintainable
 - designed properly
-- uses consistent coding style
+- uses consistent (Coding style)[https://github.com/fastalgorithms/chunkie/wiki/Coding-style]
 - documented
 
 

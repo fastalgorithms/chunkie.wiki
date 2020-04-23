@@ -10,9 +10,10 @@ e.g. using assert statements to check input.
 * Unless absolutely necessary, calling sequences should not be changed for existing
 functions.
 * Non-user-facing routines should be relegated to class folders (starting with @) or 
-namespace folders (starting with +). Any chunkie routines (which are not part of 
-external submodules, like FLAM) should be automatically visible to MATLAB once the
-chunkie folder is on the MATLAB path (this is accomplished for top-level files,
+namespace folders (starting with +). 
+- Any chunkie routines (which are not part of external submodules, like FLAM) 
+should be automatically visible to MATLAB once the chunkie folder is on the 
+MATLAB path (this is accomplished for top-level files,
 files in the namespace folders, and files in the class folders).
 * Do not create a new namespace folder. Subfolders of the existing namespaces should 
 be sufficient.

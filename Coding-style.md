@@ -16,6 +16,8 @@ be sufficient.
 * Do not create a new class unless that is the issue at hand.
 * Code should be pure MATLAB unless there is a specific plan/need for compiled languages.
 Compiled code will not be considered core chunkie in any case.
+* Code should represent the programmer's own original work and releasable under the 
+chunkie license.
 
 # Code preferences
 

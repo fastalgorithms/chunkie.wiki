@@ -1,7 +1,6 @@
 # Coding standards
 
-* All code should be sufficiently documented
-  * Use the [template](https://github.com/fastalgorithms/chunkie/blob/master/devtools/docstyle/template_header.m)
+* All code should be sufficiently documented; use the [template](https://github.com/fastalgorithms/chunkie/blob/master/devtools/docstyle/template_header.m)
 for documenting the top of a function.
 * Otherwise, only sparse documentation is necessary.
 * Max 80 characters per line in all files (except for data). Anything wider makes 

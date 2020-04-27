@@ -6,7 +6,7 @@ We don't like process, but it's necessary for coordinating a development team. W
 - documented
 
 
-# Create an issue on Gitlab
+# Create an issue on GitHub
 
 Issues should be focused and have limited scope. Each issue should conceptually be one thing. It is common for a project to spawn multiple issues. It is also common to have to start work on one issue and then generate multiple issues. Use your best judgement, but in most cases, smaller issues are better than bigger issues.
 
@@ -49,9 +49,9 @@ Fix the issue on the branch that was created. This branch will be used to create
 
 Please limit the fixes on the branch to the issue. If you find yourself fixing other things on the branch: stop, create a new issue, and follow the process to fix that separate issue. Multiple conceptual fixes together on one branch will slow down the time it takes for it to get into the code base and may not get in as-is.
 
-If you're fixing a bug, first create a test that demonstrates the bug. Commit that test (git commit so it gets added to the history). Then fix the issue. The test failure should go away. This test is a necessary condition for getting the patch in.
+If you're fixing a bug, first create a test that demonstrates the bug. Commit that test (git commit so it gets added to the history). Then fix the issue. The test failure should go away. This test is a necessary condition for getting the patch in. Tests should be placed in the devtools/test folder. A good naming convention for bug tests is functionname_shortnameforbugTest.m. All tests files should end in "Test.m". 
 
-If you're creating a new feature, then every new piece of code should be  tested (with exceptions). Any sections that touch existing code should be tested.
+If you're creating a new feature, then every new piece of code should be  tested (with exceptions). Any sections that touch existing code should be tested. A good naming convention for new functions is functionnameTest.m.
 
 Tip: The commit message for the final commit for the issue should have fixes #N where N is the issue number; that will make sure the issue is closed when the pull request is merged (you can also use closes or resolves in place of fixes).
 
@@ -60,11 +60,12 @@ Tip: The commit message for the final commit for the issue should have fixes #N 
 Before a pull request can make it into chunkie, it needs to be up to standards. Not all of these apply for every pull request, but for most, it does:
 
 - New / changed code must be tested. There should be new tests.
-- All existing tests must pass: ADD TESTING AUTOMATION
+- All existing tests must pass: in the devtools/test folder run 
+> runtests
 - All new / changed code must be documented.
-- Code should adore to the requirements listed in [Coding style](https://github.com/fastalgorithms/chunkie/wiki/Coding-style)
+- Code should adhere to the requirements listed in [Coding style](https://github.com/fastalgorithms/chunkie/wiki/Coding-style)
 
-Once all of these are taken care of, create a Github pull request using the Github web interface. You will have to push your branch to origin (Github fork) first in order for the web interface to know about your branch. Fill out the Pull Request Template. Then hit submit.
+Once all of these are taken care of, create a GitHub pull request using the GitHub web interface. You will have to push your branch to origin (GitHub fork) first in order for the web interface to know about your branch. Fill out the Pull Request Template. Then hit submit.
 
 # Code review of pull request
 

@@ -69,7 +69,11 @@ Once all of these are taken care of, create a GitHub pull request using the GitH
 
 # Code review of pull request
 
-Someone on the chunkie development team will look at the code for all of the parameters above.
+The first stage of code review is fully automated. The pull request will trigger GitHub to run the unit tests. You can see the progress of this on the GitHub webpage for the pull request. 
+
+If the unit tests do not pass, the pull request will not be merged and the problem must be fixed (if there is an error in the unit test itself this should be fixed and documented). 
+
+If the unit tests pass, someone on the chunkie development team will look at the code for all of the parameters above.
 
 # Fix the branch, if required
 
